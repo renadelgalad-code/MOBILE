@@ -1,11 +1,47 @@
-<div align="center">
+# Dragon Kingdom — Mobile Edition 🐉📱
+### نسخة الموبايل المخصصة للهواتف الذكية والأجهزة اللوحية
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+تطبيق ولعبة طيران التنانين ثلاثية الأبعاد التفاعلية لتعلم واختبارات اللغة الألمانية (A1 - A2 - B1 - B2)، مبنية ومحسنة خصيصاً كـ **نسخة موبايل** (Mobile-First / PWA) متكاملة.
 
-  <h1>Built with AI Studio</h2>
+---
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🌟 مميزات نسخة الموبايل (Mobile Features)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. **تحكم لمسي فائق السلاسة (Touch Flight Stick & Actions)**:
+   - عصا تحكم افتراضية (Virtual Joystick) متجاوبة لجميع الاتجاهات، والالتفاف، والارتفاع، والانقضاض.
+   - أزرار لمس مخصصة للإبهام: تعزيز السرعة النفاث (Boost)، الصعود (Climb)، الهبوط (Dive)، الطيار الآلي (Autopilot)، والانتقال المباشر للأسئلة (Frage).
+   - عزل كامل للـ `pointerId` لدعم اللمس المتعدد (Multi-touch) دون أي تعارض بين التوجيه والسرعة والكاميرا.
 
-</div>
+2. **توافق كامل مع أجهزة شاومي وسامسونج القديمة (Xiaomi & Samsung Optimization)**:
+   - مصممة خصيصاً لتعمل بكفاءة 60 إطاراً في الثانية على الهواتف بذاكرة 4 جيجابايت أو أقل (Redmi 7/8/9/10, Note series, Poco, Samsung Galaxy A/J/M).
+   - ضبط هندسي لحجم الخامات (Procedural Textures) من 512px إلى 256px لتقليل استهلاك الذاكرة (VRAM) بنسبة 75%.
+   - إلغاء حمل الـ Depth Shadow Pass واستبدالها بنظام ظلال هجين ناعم وخفيف جداً تحت التنين (`Contact Shadow Mesh`).
+   - استعادة فورية وتلقائية لمعالج الرسوميات (`webglcontextrestored`) عند أي تبديل للتطبيقات في نظام أندرويد.
+
+3. **تطبيق ويب تقدمي (PWA Ready)**:
+   - ملف `manifest.json` مدمج مع دعم التثبيت المباشر على الشاشة الرئيسية (Standalone / Fullscreen).
+   - ملاءمة كاملة للمساحات الآمنة لجميع أحجام الشاشات (`safe-area-inset` لنتوءات الكاميرا والشاشات الطولية).
+
+---
+
+## 🚀 التشغيل والتطوير (Getting Started)
+
+```bash
+# تثبيت الاعتماديات
+npm install
+
+# تشغيل خادم التطوير
+npm run dev
+
+# بناء نسخة الإنتاج الجاهزة للنشر
+npm run build
+```
+
+---
+
+## 🛠 التقنيات المستخدمة (Tech Stack)
+
+- **React 19 & TypeScript**: بنية متكاملة وسريعة الاستجابة.
+- **Three.js (r170+)**: محرك طيران ثلاثي الأبعاد مع ShaderMaterial لمعالجة الطقس والإضاءة مباشرة على المعالج الرسومي (GPU).
+- **Tailwind CSS**: تصميم متجاوب لجميع مقاسات الموبايل والتابلت.
+- **Web Audio API**: مؤثرات صوتية تفاعلية تحاكي سرعة الرياح وحركات أجنحة التنين بدون ملفات خارجية ثقيلة.

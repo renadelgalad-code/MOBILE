@@ -1,0 +1,30 @@
+{
+  "name": "Dragon Kingdom — Mobile Edition",
+  "short_name": "Dragon Mobile",
+  "description": "Vier 3D-Drachenreiche mit nativer Touch-Steuerung, optimiert für alle Mobilgeräte und Tablets.",
+  "start_url": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0a1017",
+  "theme_color": "#141a22",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
